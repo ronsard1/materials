@@ -1,0 +1,5 @@
+Gate Pass Notification - GP20251112203944402
+Recipient: Abel  (ronsardrugirangoga@gmail.com)
+Gate Pass File: gate_pass_images/gate_pass_GP20251112203944402.png
+Generated: 2025-11-12 20:39:46
+Action Required: Manually send gate pass to recipient

@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Military Gate Pass - GP20251112161706643</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Arial', sans-serif; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .gate-pass {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+            max-width: 600px;
+            width: 100%;
+        }
+        .header {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            position: relative;
+        }
+        .header::before {
+            content: '⚔️';
+            font-size: 3rem;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            opacity: 0.3;
+        }
+        .military-badge {
+            background: #e74c3c;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        .pass-number {
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin: 10px 0;
+            color: #f39c12;
+        }
+        .content {
+            padding: 30px;
+        }
+        .gate-pass-image {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .gate-pass-image img {
+            max-width: 100%;
+            height: auto;
+            border: 2px solid #34495e;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .instructions {
+            background: #fff3cd;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #ffc107;
+            margin-top: 20px;
+        }
+        .footer {
+            background: #34495e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 12px;
+        }
+        .print-btn {
+            background: #27ae60;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 20px 0;
+            width: 100%;
+            transition: background 0.3s;
+        }
+        .print-btn:hover {
+            background: #219653;
+        }
+        @media print {
+            body { background: white; }
+            .print-btn { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class='gate-pass'>
+        <div class='header'>
+            <div class='military-badge'>MILITARY INSTITUTION</div>
+            <h1>GATE PASS</h1>
+            <div class='pass-number'>GP20251112161706643</div>
+            <p>Authorized Vehicle Movement</p>
+        </div>
+        
+        <div class='content'>
+            <div class='gate-pass-image'>
+                <img src='data:image/png;base64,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QCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgODUQ+NATCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIAVjNpIAAAcwSURBVBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFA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' alt='Gate Pass for GP20251112161706643'>
+            </div>
+            
+            <button class='print-btn' onclick='window.print()'>
+                🖨️ Print Gate Pass
+            </button>
+            
+            <div class='instructions'>
+                <h4>⚡ Military Protocols</h4>
+                <ul style='margin: 10px 0; padding-left: 20px;'>
+                    <li>Present this gate pass at the security gate</li>
+                    <li>QR code will be scanned at exit and return</li>
+                    <li>Return before expected time: Thursday, November 13, 2025 at 6:48 PM</li>
+                    <li>Follow all security protocols during mission</li>
+                    <li>Keep this document secure at all times</li>
+                    <li>Report any issues immediately to command</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class='footer'>
+            <p><strong>Military Institution Vehicle Management System</strong></p>
+            <p>This is an official military document - Unauthorized possession is prohibited</p>
+            <p>Generated on: Wednesday, November 12, 2025 at 4:17 PM</p>
+        </div>
+    </div>
+    
+    <script>
+        // Auto-print option (uncomment if needed)
+        // window.onload = function() { window.print(); }
+    </script>
+</body>
+</html>
+    

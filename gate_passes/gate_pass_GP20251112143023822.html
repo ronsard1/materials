@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='UTF-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <title>Military Gate Pass - GP20251112143023822</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Arial', sans-serif; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .gate-pass {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+            max-width: 500px;
+            width: 100%;
+        }
+        .header {
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            position: relative;
+        }
+        .header::before {
+            content: '⚔️';
+            font-size: 3rem;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            opacity: 0.3;
+        }
+        .military-badge {
+            background: #e74c3c;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        .pass-number {
+            font-size: 1.8rem;
+            font-weight: bold;
+            margin: 10px 0;
+            color: #f39c12;
+        }
+        .content {
+            padding: 30px;
+        }
+        .recipient-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 4px solid #3498db;
+        }
+        .mission-details {
+            background: #e8f4fd;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 4px solid #2ecc71;
+        }
+        .qr-section {
+            text-align: center;
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            margin: 20px 0;
+            border: 2px dashed #34495e;
+        }
+        .qr-code img {
+            max-width: 200px;
+            height: auto;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 10px;
+            background: white;
+        }
+        .instructions {
+            background: #fff3cd;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #ffc107;
+            margin-top: 20px;
+        }
+        .footer {
+            background: #34495e;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 12px;
+        }
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #eee;
+        }
+        .detail-label {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .detail-value {
+            color: #34495e;
+            text-align: right;
+        }
+        .print-btn {
+            background: #27ae60;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 20px 0;
+            width: 100%;
+            transition: background 0.3s;
+        }
+        .print-btn:hover {
+            background: #219653;
+        }
+        @media print {
+            body { background: white; }
+            .print-btn { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class='gate-pass'>
+        <div class='header'>
+            <div class='military-badge'>MILITARY INSTITUTION</div>
+            <h1>GATE PASS</h1>
+            <div class='pass-number'>GP20251112143023822</div>
+            <p>Authorized Vehicle Movement</p>
+        </div>
+        
+        <div class='content'>
+            <div class='recipient-info'>
+                <h3>🎖️ Personnel Information</h3>
+                <div class='detail-row'>
+                    <span class='detail-label'>Name:</span>
+                    <span class='detail-value'><strong>RONSARD</strong></span>
+                </div>
+                <div class='detail-row'>
+                    <span class='detail-label'>Pass Number:</span>
+                    <span class='detail-value'>GP20251112143023822</span>
+                </div>
+                <div class='detail-row'>
+                    <span class='detail-label'>Issued On:</span>
+                    <span class='detail-value'>Wednesday, November 12, 2025 at 2:30 PM</span>
+                </div>
+            </div>
+            
+            <div class='mission-details'>
+                <h3>📋 Mission Details</h3>
+                <div class='detail-row'>
+                    <span class='detail-label'>Destination:</span>
+                    <span class='detail-value'>hhh</span>
+                </div>
+                <div class='detail-row'>
+                    <span class='detail-label'>Purpose:</span>
+                    <span class='detail-value'>Fieldwork</span>
+                </div>
+                <div class='detail-row'>
+                    <span class='detail-label'>Time Out:</span>
+                    <span class='detail-value'>Wednesday, November 12, 2025 at 11:54 AM</span>
+                </div>
+                <div class='detail-row'>
+                    <span class='detail-label'>Expected Return:</span>
+                    <span class='detail-value'>Thursday, November 13, 2025 at 1:57 PM</span>
+                </div>
+            </div>
+            
+            <div class='qr-section'>
+                <h3>📷 SCAN AT GATE</h3>
+                <p>Present this QR code at the gate for scanning</p>
+                <div class='qr-code'>
+                    <img src='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASIAAAEiAQMAAABncE31AAAABlBMVEX///8AAABVwtN+AAAACXBIWXMAAA7EAAAOxAGVKw4bAAABR0lEQVRoge2YyxHDIAxEmXEBlOTWXVIKYIaA0AfyubG+ePfgGPTsiyJWVkoU9UjlqrraQi+5JNstpICU/raYoEdNZ4sJH1FSIEoSIXlpckoeInUP1YFeLKTup3z7fCVSN1Gi4QU9psslSgpCuSPnkqbLP98mtY8KSawXxo8YKQQlNiCxdhFD0GXVh0jBKEfT2oTGk6RQVPZDSWJ2Hg1HXs4vUrsp6T/trnpPKgpHJgWhYtRgruB9kbZEpHBUfHe18+iomqGXHlSkYJT8/z0b57BlNwl3BVIAqmfjMnTa7pqqgxSAskZo1MTlH2Tf/Sqp3VQouwVHxeRCCkdNkwezhhQziOkNpPZTmgOrDgUUJQWmavT+7g+659VBCkrlsgx8bP5D6gZqLPWc+nQFUhhKNFxh3MUMghSU0pSEIag32wyCFIyiqMfpDRk9viTJekACAAAAAElFTkSuQmCC' alt='QR Code for Gate Pass GP20251112143023822'>
+                </div>
+                <p><small>Scan this code when leaving and returning</small></p>
+            </div>
+            
+            <button class='print-btn' onclick='window.print()'>
+                🖨️ Print Gate Pass
+            </button>
+            
+            <div class='instructions'>
+                <h4>⚡ Military Protocols</h4>
+                <ul style='margin: 10px 0; padding-left: 20px;'>
+                    <li>Present military ID with this gate pass</li>
+                    <li>QR code will be scanned at exit and return</li>
+                    <li>Return before expected time</li>
+                    <li>Follow all security protocols</li>
+                    <li>Keep this document secure</li>
+                    <li>Report any issues immediately</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class='footer'>
+            <p><strong>Military Institution Vehicle Management System</strong></p>
+            <p>This is an official military document</p>
+            <p>Generated on: Wednesday, November 12, 2025 at 2:30 PM</p>
+        </div>
+    </div>
+    
+    <script>
+        // Auto-print option (uncomment if needed)
+        // window.onload = function() { window.print(); }
+    </script>
+</body>
+</html>
+    

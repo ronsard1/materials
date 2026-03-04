@@ -1,0 +1,21 @@
+# Logs
+*.log
+php_errors.log
+
+# Generated files (auto created)
+gate_pass_pdfs/
+gate_pass_images/
+qrcodes/
+
+# Environment / local config (if contains DB password)
+
+
+# XAMPP / local environment files
+.DS_Store
+Thumbs.db
+
+# VS Code settings (optional)
+.vscode/
+
+# Vendor libraries (if installed via composer)
+vendor/
